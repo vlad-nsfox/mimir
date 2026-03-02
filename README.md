@@ -35,7 +35,7 @@
 ## 📦 Download
 
 <p align="center">
-  <a href="https://github.com/stensmir/mimir/releases/latest/download/Mimir_0.3.3_aarch64.dmg">
+  <a href="https://github.com/stensmir/mimir/releases/latest">
     <img src="https://img.shields.io/badge/Download_for_macOS-DMG-4ade80?style=for-the-badge&logo=apple&logoColor=white" alt="Download DMG">
   </a>
 </p>
